@@ -14,3 +14,11 @@ python -m pytest
 
 The project exposes a stable verification command (`python -m pytest`) and contains no deployment
 or external-service dependency.
+
+## Usage
+
+`divide()` divides one number by another:
+
+- `numerator`: the number to be divided.
+- `denominator`: the number to divide by.
+- Returned quotient: the result produced by `divide()`.

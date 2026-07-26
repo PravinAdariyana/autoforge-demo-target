@@ -14,3 +14,15 @@ python -m pytest
 
 The project exposes a stable verification command (`python -m pytest`) and contains no deployment
 or external-service dependency.
+
+## Usage
+
+Import `divide` from the calculator module and call it with a numerator and denominator:
+
+```python
+from demo_target.calculator import divide
+
+divide(10, 2)  # 5
+```
+
+Calling `divide()` with a zero denominator raises `ValueError`.
